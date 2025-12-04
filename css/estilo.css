@@ -1,0 +1,235 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+#navegacao{
+  background-color: rgba(255, 255, 255, 0.7);
+  border-bottom: 1px solid #d8d8d8;
+  height: 45px;
+}
+
+#navegacao2{
+  background-color: rgb(0, 0, 0, 0.7);
+  border-bottom: 1px solid #d8d8d8;
+  height: 45px;
+}
+
+body{
+  font-size: 16px;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  background: #f3f3f3;
+}
+
+#bodydesenvolvedor{
+  font-size: 16px;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  background-image: url(../img/pink.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  
+}
+
+#bodyapps{
+  font-size: 16px;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  background-image: url(../img/fundo4.png);
+  background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+}
+
+#bodygames{
+  font-size: 16px;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  background-image: url(../img/gamesfundo1.png);
+  background-repeat: no-repeat; 
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+}
+
+#area{
+  width: 720px;
+  margin: 0 auto;
+}
+
+#area-principal{
+  width: 720px;
+  margin: 10px auto 10px auto;
+}
+
+#postagem{
+  background-color: rgba(255, 255, 255, 0.7);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 20px
+}
+
+#postagem2{
+  background-color: rgb(0, 0, 0, 0.7);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 20px
+}
+
+
+.data-postagem{
+  font-size: 14px;
+  border-bottom: 1px solid #f4f4f4;
+  display: block; 
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.data-postagem2{
+  font-size: 14px;
+  border-bottom: 1px solid #f4f4f4;
+  display: block; 
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.fonte-da-postagem{
+  font-size: 12px;
+  border-bottom: 1px solid #f4f4f4;
+  display: block; 
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.img-postagem{
+  float: left;
+  margin: 0 10px 5px 0;
+  padding: 5px;
+}
+
+.img-postagem2{
+  float: right;
+  margin: 5px 5px 5px 0;
+  padding-left: 15px;
+  padding-right: 3px;
+  padding-bottom: 3px;
+}
+
+.postado-por2{
+  border-left: 5px solid #ffffff;
+  padding-left: 5px;
+  display: block;
+  margin-top: 10px;
+}
+
+.postado-por3{
+  border-left: 5px solid #ffffff;
+  padding-left: 5px;
+  display: block;
+  color: #fff;
+  margin-top: 10px;
+}
+
+.verde{
+  color: #b9c941;
+}
+
+h2{
+  color: #b9c941
+}
+
+.branco{
+  color: #fff;
+}
+
+.azulescuro{
+  color: #173797
+}
+
+.rosaescuro{
+  color: #e00182
+}
+
+.roxoescuro{
+  color: #6c0193
+}
+
+p{
+  text-align: justify;
+  word-break: break-word;
+}
+
+#textodesenvolvedor{
+  text-align: justify;
+  color: #fff;
+  word-break: break-word;
+}
+
+#menu{
+  float: right;
+  padding: 10px 0 10px 0;
+}
+
+#logo{
+  float: left;
+}
+
+a{
+  text-decoration: none;
+  padding: 9px;
+}
+
+#linkgames:link{
+  color: #6c0193;
+}
+
+#linkgames:visited{
+  color: #6c0193;
+}
+
+#linkgames:hover{
+  color: #fff;
+  background-color: #6c0193;
+  border-radius: 10px;
+}
+
+#linkgames:active{
+  color: #000000;
+}
+
+a:link{
+  color: #173797;
+}
+
+a:visited{
+  color: #173797;
+}
+
+a:hover{
+  color: #fff;
+  background-color: rgba(23, 55, 151);
+  border-radius: 10px;
+}
+
+a:active{
+  color: #000000;
+}
+
+#link3:link{
+  color: ##e00182;
+}
+
+#link3:visited{
+  color: #e00182;
+}
+
+#link3:hover{
+  color: #fff;
+  background-color: #e00182;
+  border-radius: 10px;
+}
+
+#link3:active{
+  color: #000000;
+}
